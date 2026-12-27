@@ -1,16 +1,13 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm WFMAA15
 
-<!--
-**WFMAA15/WFMAA15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing WFMAA15; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WFMAA15&theme=radical" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=WFMAA15&theme=radical&no-frame=true&row=1&column=4" />
+
